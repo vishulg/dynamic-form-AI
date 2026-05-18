@@ -1,0 +1,1143 @@
+{
+  "form": {
+    "id": "grips_reinsurance_underwriting_form",
+    "title": "GRIPS Solution - New Risk Data Sheet",
+    "description": "AI-assisted reinsurance underwriting and risk onboarding form",
+    "layout": "single-page",
+    "submitButton": {
+      "label": "Submit Proposal"
+    }
+  },
+
+  "settings": {
+    "showProgressBar": true,
+    "showSectionCards": true,
+    "enableAutosave": true,
+    "showResetButton": true,
+    "glassmorphism": false,
+    "animations": true,
+    "stickySubmitBar": true,
+    "theme": "enterprise-light",
+    "aiExtraction": true,
+    "confidenceIndicators": true,
+    "documentUpload": true
+  },
+
+  "sections": [
+    {
+      "id": "risk_identification",
+      "title": "Risk Identification",
+      "description": "Proposal and risk reference details",
+      "background": "#0d4481"
+    },
+
+    {
+      "id": "branch_underwriter",
+      "title": "Branch, Underwriter & Others",
+      "description": "Branch and underwriting information",
+      "background": "#0d4481"
+    },
+
+    {
+      "id": "cedant_risk_details",
+      "title": "Cedant & Risk Details",
+      "description": "Cedant and policy information",
+      "background": "#0d4481"
+    },
+
+    {
+      "id": "cresta_zone",
+      "title": "Cresta Zone Accumulation",
+      "description": "Geographical accumulation details",
+      "background": "#0d4481"
+    },
+
+    {
+      "id": "section_details",
+      "title": "Section Details",
+      "description": "Policy section information",
+      "background": "#0d4481"
+    },
+
+    {
+      "id": "risk_details",
+      "title": "Risk Details",
+      "description": "Detailed underwriting risk information",
+      "background": "#8b1a1a"
+    },
+
+    {
+      "id": "coverage",
+      "title": "Coverage",
+      "description": "Territory and portfolio coverage",
+      "background": "#8b1a1a"
+    },
+
+    {
+      "id": "risk_limits",
+      "title": "Risk Limits",
+      "description": "Retention and loss information",
+      "background": "#8b1a1a"
+    },
+
+    {
+      "id": "participation_leader",
+      "title": "Participation & Leader Details",
+      "description": "Participation and underwriting shares",
+      "background": "#8b1a1a"
+    },
+
+    {
+      "id": "installment_details",
+      "title": "Installment Details",
+      "description": "Premium installment configuration",
+      "background": "#0d4481"
+    },
+
+    {
+      "id": "retro_contracts",
+      "title": "Retro Contracts",
+      "description": "Retrocession contract information",
+      "background": "#8b1a1a"
+    },
+
+    {
+      "id": "acquisition_cost",
+      "title": "Acquisition Cost",
+      "description": "Commission and brokerage details",
+      "background": "#8b1a1a"
+    },
+
+    {
+      "id": "remarks_exclusions",
+      "title": "Exclusions and Remarks",
+      "description": "Recommendations and exclusions",
+      "background": "#8b1a1a"
+    },
+
+    {
+      "id": "document_upload",
+      "title": "Document Upload",
+      "description": "Supporting document management",
+      "background": "#8b1a1a"
+    }
+  ],
+
+  "fields": [
+    {
+      "id": "proposal_no",
+      "section": "risk_identification",
+      "name": "proposalNo",
+      "label": "Proposal No",
+      "type": "text",
+      "readonly": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 6,
+        "highlightReadonly": true
+      }
+    },
+
+    {
+      "id": "branch_location",
+      "section": "branch_underwriter",
+      "name": "branchLocation",
+      "label": "Branch / Location",
+      "type": "select",
+      "required": true,
+      "aiMappable": true,
+      "options": [
+        {
+          "label": "Head Office",
+          "value": "head_office"
+        },
+        {
+          "label": "Singapore",
+          "value": "singapore"
+        },
+        {
+          "label": "Dubai",
+          "value": "dubai"
+        },
+        {
+          "label": "London",
+          "value": "london"
+        },
+        {
+          "label": "Kuala Lumpur",
+          "value": "kuala_lumpur"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "inward_business_type",
+      "section": "branch_underwriter",
+      "name": "inwardBusinessType",
+      "label": "Inward Business Type",
+      "type": "select",
+      "required": true,
+      "aiMappable": true,
+      "options": [
+        {
+          "label": "Facultative",
+          "value": "facultative"
+        },
+        {
+          "label": "Treaty - Proportional",
+          "value": "treaty_proportional"
+        },
+        {
+          "label": "Treaty - Non-Proportional",
+          "value": "treaty_non_proportional"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "profit_centre",
+      "section": "branch_underwriter",
+      "name": "profitCentre",
+      "label": "Profit Centre",
+      "type": "select",
+      "options": [
+        {
+          "label": "PC-001",
+          "value": "pc_001"
+        },
+        {
+          "label": "PC-002",
+          "value": "pc_002"
+        },
+        {
+          "label": "PC-003",
+          "value": "pc_003"
+        }
+      ],
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "uw_capacity_usd",
+      "section": "branch_underwriter",
+      "name": "uwCapacityUsd",
+      "label": "UW Capacity (USD)",
+      "type": "number",
+      "currency": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "underwriter",
+      "section": "branch_underwriter",
+      "name": "underwriter",
+      "label": "Underwriter",
+      "type": "select",
+      "options": [
+        {
+          "label": "John Smith",
+          "value": "john_smith"
+        },
+        {
+          "label": "Priya Nair",
+          "value": "priya_nair"
+        },
+        {
+          "label": "Ahmad Hassan",
+          "value": "ahmad_hassan"
+        }
+      ],
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "ceding_company",
+      "section": "cedant_risk_details",
+      "name": "cedingCompany",
+      "label": "Ceding Company",
+      "type": "text",
+      "required": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "inception_date",
+      "section": "cedant_risk_details",
+      "name": "inceptionDate",
+      "label": "Inception Date",
+      "type": "date",
+      "required": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 3
+      }
+    },
+
+    {
+      "id": "expiry_date",
+      "section": "cedant_risk_details",
+      "name": "expiryDate",
+      "label": "Expiry Date",
+      "type": "date",
+      "required": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 3
+      }
+    },
+
+    {
+      "id": "uw_year_from",
+      "section": "cedant_risk_details",
+      "name": "uwYearFrom",
+      "label": "UW Year From",
+      "type": "select",
+      "aiMappable": true,
+      "options": [
+        {
+          "label": "2023",
+          "value": "2023"
+        },
+        {
+          "label": "2024",
+          "value": "2024"
+        },
+        {
+          "label": "2025",
+          "value": "2025"
+        },
+        {
+          "label": "2026",
+          "value": "2026"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "uw_year_to",
+      "section": "cedant_risk_details",
+      "name": "uwYearTo",
+      "label": "UW Year To",
+      "type": "select",
+      "aiMappable": true,
+      "options": [
+        {
+          "label": "2023",
+          "value": "2023"
+        },
+        {
+          "label": "2024",
+          "value": "2024"
+        },
+        {
+          "label": "2025",
+          "value": "2025"
+        },
+        {
+          "label": "2026",
+          "value": "2026"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "type_of_business",
+      "section": "cedant_risk_details",
+      "name": "typeOfBusiness",
+      "label": "Type of Business",
+      "type": "select",
+      "aiMappable": true,
+      "options": [
+        {
+          "label": "Facultative - Proportional",
+          "value": "fac_prop"
+        },
+        {
+          "label": "Facultative - Non Proportional",
+          "value": "fac_non_prop"
+        },
+        {
+          "label": "Treaty - Proportional",
+          "value": "treaty_prop"
+        },
+        {
+          "label": "Treaty - Non Proportional",
+          "value": "treaty_non_prop"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "cresta_zone",
+      "section": "cresta_zone",
+      "name": "crestaZone",
+      "label": "CRESTA Zone",
+      "type": "text",
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "section_name",
+      "section": "section_details",
+      "name": "sectionName",
+      "label": "Section Name",
+      "type": "text",
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "original_currency",
+      "section": "risk_details",
+      "name": "originalCurrency",
+      "label": "Original Currency",
+      "type": "select",
+      "required": true,
+      "options": [
+        {
+          "label": "USD",
+          "value": "usd"
+        },
+        {
+          "label": "GBP",
+          "value": "gbp"
+        },
+        {
+          "label": "EUR",
+          "value": "eur"
+        },
+        {
+          "label": "THB",
+          "value": "thb"
+        },
+        {
+          "label": "MYR",
+          "value": "myr"
+        },
+        {
+          "label": "SGD",
+          "value": "sgd"
+        },
+        {
+          "label": "AED",
+          "value": "aed"
+        }
+      ],
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "exchange_rate",
+      "section": "risk_details",
+      "name": "exchangeRate",
+      "label": "Exchange Rate",
+      "type": "number",
+      "decimal": true,
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "class_of_business",
+      "section": "risk_details",
+      "name": "classOfBusiness",
+      "label": "Class",
+      "type": "select",
+      "options": [
+        {
+          "label": "Property",
+          "value": "property"
+        },
+        {
+          "label": "Casualty",
+          "value": "casualty"
+        },
+        {
+          "label": "Marine",
+          "value": "marine"
+        },
+        {
+          "label": "Aviation",
+          "value": "aviation"
+        },
+        {
+          "label": "Engineering",
+          "value": "engineering"
+        },
+        {
+          "label": "Motor",
+          "value": "motor"
+        },
+        {
+          "label": "Life",
+          "value": "life"
+        }
+      ],
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "sub_class",
+      "section": "risk_details",
+      "name": "subClass",
+      "label": "Sub Class",
+      "type": "text",
+      "required": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "regulated_sub_class",
+      "section": "risk_details",
+      "name": "regulatedSubClass",
+      "label": "Regulated Sub Class",
+      "type": "select",
+      "options": [
+        {
+          "label": "Fire",
+          "value": "fire"
+        },
+        {
+          "label": "Industries All Risks",
+          "value": "industries_all_risks"
+        },
+        {
+          "label": "Engineering",
+          "value": "engineering"
+        }
+      ],
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "insured_name",
+      "section": "risk_details",
+      "name": "insuredName",
+      "label": "Insured Name",
+      "type": "text",
+      "required": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "interest_covered",
+      "section": "risk_details",
+      "name": "interestCovered",
+      "label": "Interest Covered",
+      "type": "textarea",
+      "rows": 3,
+      "autoResize": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 12
+      }
+    },
+
+    {
+      "id": "location",
+      "section": "risk_details",
+      "name": "location",
+      "label": "Location",
+      "type": "text",
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "city",
+      "section": "risk_details",
+      "name": "city",
+      "label": "City",
+      "type": "text",
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "latitude",
+      "section": "risk_details",
+      "name": "latitude",
+      "label": "Latitude",
+      "type": "number",
+      "decimal": true,
+      "ui": {
+        "colSpan": 2
+      }
+    },
+
+    {
+      "id": "longitude",
+      "section": "risk_details",
+      "name": "longitude",
+      "label": "Longitude",
+      "type": "number",
+      "decimal": true,
+      "ui": {
+        "colSpan": 2
+      }
+    },
+
+    {
+      "id": "section_inspection_data",
+      "section": "risk_details",
+      "name": "sectionInspectionData",
+      "label": "Section Inspection Date",
+      "type": "date",
+      "required": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "section_expiry_date",
+      "section": "risk_details",
+      "name": "sectionExpiryDate",
+      "label": "Section Expiry Date",
+      "type": "date",
+      "required": true,
+      "aiMappable": true,
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "territory_region",
+      "section": "coverage",
+      "name": "territoryRegion",
+      "label": "Territory / Region",
+      "type": "text",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "countries_included",
+      "section": "coverage",
+      "name": "countriesIncluded",
+      "label": "Countries Included",
+      "type": "text",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "countries_excluded",
+      "section": "coverage",
+      "name": "countriesExcluded",
+      "label": "Countries Excluded",
+      "type": "text",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "territory_scope",
+      "section": "coverage",
+      "name": "territoryScope",
+      "label": "Territory Scope",
+      "type": "text",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "portfolio_covered",
+      "section": "coverage",
+      "name": "portfolioCovered",
+      "label": "Portfolio Covered",
+      "type": "text",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "loc_issued",
+      "section": "coverage",
+      "name": "locIssued",
+      "label": "LOC Issued?",
+      "type": "radio",
+      "options": [
+        {
+          "label": "Yes",
+          "value": "yes"
+        },
+        {
+          "label": "No",
+          "value": "no"
+        }
+      ],
+      "ui": {
+        "colSpan": 6,
+        "variant": "pill"
+      }
+    },
+
+    {
+      "id": "cedants_retention",
+      "section": "risk_limits",
+      "name": "cedantsRetention",
+      "label": "Cedant's Retention",
+      "type": "number",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "cedants_retention_type",
+      "section": "risk_limits",
+      "name": "cedantsRetentionType",
+      "label": "Cedant's Retention Type",
+      "type": "radio",
+      "options": [
+        {
+          "label": "Amount",
+          "value": "amount"
+        },
+        {
+          "label": "Percentage",
+          "value": "percentage"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "loss_record",
+      "section": "risk_limits",
+      "name": "lossRecord",
+      "label": "Loss Record",
+      "type": "radio",
+      "options": [
+        {
+          "label": "Yes",
+          "value": "yes"
+        },
+        {
+          "label": "No",
+          "value": "no"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "broker",
+      "section": "participation_leader",
+      "name": "broker",
+      "label": "Broker",
+      "type": "text",
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "payment_partner",
+      "section": "participation_leader",
+      "name": "paymentPartner",
+      "label": "Payment Partner",
+      "type": "select",
+      "options": [
+        {
+          "label": "Broker",
+          "value": "broker"
+        },
+        {
+          "label": "Cedant",
+          "value": "cedant"
+        },
+        {
+          "label": "Direct",
+          "value": "direct"
+        }
+      ],
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "proposal_status",
+      "section": "participation_leader",
+      "name": "proposalStatus",
+      "label": "Proposal Status",
+      "type": "select",
+      "options": [
+        {
+          "label": "Proposal Pending",
+          "value": "pending"
+        },
+        {
+          "label": "Accepted",
+          "value": "accepted"
+        },
+        {
+          "label": "Rejected",
+          "value": "rejected"
+        },
+        {
+          "label": "Not Taken Up",
+          "value": "not_taken_up"
+        }
+      ],
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "acceptance_date",
+      "section": "participation_leader",
+      "name": "acceptanceDate",
+      "label": "Acceptance Date",
+      "type": "date",
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "share_written_pct",
+      "section": "participation_leader",
+      "name": "shareWrittenPct",
+      "label": "Share Written %",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "share_signed_pct",
+      "section": "participation_leader",
+      "name": "shareSignedPct",
+      "label": "Share Signed %",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "lead_underwriter",
+      "section": "participation_leader",
+      "name": "leadUnderwriter",
+      "label": "Lead Underwriter",
+      "type": "text",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "lead_underwriter_share_pct",
+      "section": "participation_leader",
+      "name": "leadUnderwriterSharePct",
+      "label": "Lead Underwriter Share %",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "capacity_utilization_pct",
+      "section": "participation_leader",
+      "name": "capacityUtilizationPct",
+      "label": "Capacity Utilization %",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "gwpi_oc_100",
+      "section": "installment_details",
+      "name": "gwpiOc100",
+      "label": "GWPI - OC - 100%",
+      "type": "number",
+      "currency": true,
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "num_installments",
+      "section": "installment_details",
+      "name": "numInstallments",
+      "label": "No. of Installments",
+      "type": "number",
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "payment_due_days",
+      "section": "installment_details",
+      "name": "paymentDueDays",
+      "label": "Payment Due Days",
+      "type": "number",
+      "ui": {
+        "colSpan": 4
+      }
+    },
+
+    {
+      "id": "installments",
+      "section": "installment_details",
+      "name": "installments",
+      "label": "Installment Schedule",
+      "type": "table",
+      "addRow": true,
+      "deleteRow": true,
+      "columns": [
+        {
+          "id": "installment_no",
+          "label": "Inst No",
+          "type": "number",
+          "readonly": true
+        },
+        {
+          "id": "installment_date",
+          "label": "Installment Date",
+          "type": "date"
+        },
+        {
+          "id": "deposit_premium_pct",
+          "label": "Deposit Premium %",
+          "type": "number"
+        },
+        {
+          "id": "deposit_premium_oc",
+          "label": "Deposit Premium - 100% - OC",
+          "type": "number"
+        },
+        {
+          "id": "payment_due_days",
+          "label": "Payment Due Days",
+          "type": "number"
+        }
+      ],
+      "ui": {
+        "colSpan": 12
+      }
+    },
+
+    {
+      "id": "retro_details",
+      "section": "retro_contracts",
+      "name": "retroDetails",
+      "label": "Enter All Details?",
+      "type": "radio",
+      "defaultValue": "yes",
+      "options": [
+        {
+          "label": "Yes",
+          "value": "yes"
+        },
+        {
+          "label": "No",
+          "value": "no"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "retention_pct",
+      "section": "retro_contracts",
+      "name": "retentionPct",
+      "label": "Retention %",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "brokerage_pct",
+      "section": "acquisition_cost",
+      "name": "brokeragePct",
+      "label": "Brokerage (%)",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 3
+      }
+    },
+
+    {
+      "id": "commission_pct",
+      "section": "acquisition_cost",
+      "name": "commissionPct",
+      "label": "Commission (%)",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 3
+      }
+    },
+
+    {
+      "id": "cedants_country_tax_pct",
+      "section": "acquisition_cost",
+      "name": "cedantsCountryTaxPct",
+      "label": "Cedant's Country Tax (%)",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 3
+      }
+    },
+
+    {
+      "id": "other_cost_pct",
+      "section": "acquisition_cost",
+      "name": "otherCostPct",
+      "label": "Other Cost (%)",
+      "type": "number",
+      "suffix": "%",
+      "ui": {
+        "colSpan": 3
+      }
+    },
+
+    {
+      "id": "bonus",
+      "section": "acquisition_cost",
+      "name": "bonus",
+      "label": "Bonus",
+      "type": "select",
+      "options": [
+        {
+          "label": "--None--",
+          "value": "none"
+        },
+        {
+          "label": "Profit Commission",
+          "value": "profit_commission"
+        },
+        {
+          "label": "Low Claim Bonus",
+          "value": "low_claim_bonus"
+        },
+        {
+          "label": "No Claim Bonus",
+          "value": "no_claim_bonus"
+        }
+      ],
+      "ui": {
+        "colSpan": 6
+      }
+    },
+
+    {
+      "id": "underwriters_recommendations",
+      "section": "remarks_exclusions",
+      "name": "underwritersRecommendations",
+      "label": "Underwriter's Recommendations",
+      "type": "textarea",
+      "rows": 4,
+      "autoResize": true,
+      "ui": {
+        "colSpan": 12
+      }
+    },
+
+    {
+      "id": "exclusions",
+      "section": "remarks_exclusions",
+      "name": "exclusions",
+      "label": "Exclusions",
+      "type": "textarea",
+      "rows": 3,
+      "autoResize": true,
+      "ui": {
+        "colSpan": 12
+      }
+    },
+
+    {
+      "id": "supporting_documents",
+      "section": "document_upload",
+      "name": "supportingDocuments",
+      "label": "Supporting Documents",
+      "type": "file-multiple",
+      "accept": ".pdf,.doc,.docx,.xlsx,.png,.jpg,.jpeg",
+      "maxFiles": 20,
+      "preview": true,
+      "ui": {
+        "colSpan": 12,
+        "dropzone": true
+      }
+    }
+  ]
+}
